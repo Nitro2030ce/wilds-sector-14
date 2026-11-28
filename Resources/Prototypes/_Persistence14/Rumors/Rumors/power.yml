@@ -34,7 +34,7 @@
 - type: rumor
   id: PowerElder
   name: Other Worldly Power
-  description: "A great amount of power is required to call forth a servant of the Elders, power the devices within the temple and we shall reward you handsomely."
+  description: "A great amount of power is required to call forth a servant of the Unknown, power the devices within the temple and we shall reward you handsomely."
   eventGrids:
     - /Maps/Rumors/Charge/elder-charge.yml
   cashReward: 5000
@@ -45,7 +45,7 @@
 - type: rumor
   id: PowerGreen
   name: Power Banks
-  description: "An old piece of an NT station got pulled into your sector, kill the creatures on board and charge the 2 SMESs and the substation, we'll make it worth your while."
+  description: "An old piece of a station got pulled into your sector, kill the creatures on board and charge the 2 SMESs and the substation, we'll make it worth your while."
   eventGrids:
     - /Maps/Rumors/Charge/zed-charge.yml
   cashReward: 5000

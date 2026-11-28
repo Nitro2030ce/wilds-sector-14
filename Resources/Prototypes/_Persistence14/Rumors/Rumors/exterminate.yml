@@ -41,7 +41,7 @@
 - type: rumor
   id: ExterminateGreen
   name: Corpse Disposal
-  description: "An old NT station got dumped into the Threshold, we need you to go in and make sure its cleared of all hostiles."
+  description: "An old station got dumped into the sector, we need you to go in and make sure its cleared of all hostiles."
   eventGrids:
     - /Maps/Rumors/Exterminate/Medium/zed-lab.yml
     - /Maps/Rumors/Exterminate/Medium/zed-charge-kill.yml
@@ -53,7 +53,7 @@
 - type: rumor
   id: ExterminateElder
   name: Summoning Breach!
-  description: "Elder summonings have escaped their control, where they'll wreak havoc, no doubt."
+  description: "Summoned beings have escaped control, they'll wreak havoc, no doubt."
   eventGrids:
     - /Maps/Rumors/Exterminate/Medium/elder-exterminate.yml
     - /Maps/Rumors/Exterminate/Medium/meatball.yml
