@@ -41,6 +41,7 @@
     channels:
     - Supply
   - type: SalvageMagnet
+    tractorCordProto: SalvageMagnetBeamCord
   - type: SalvageMagnetData
     activeTime: 900
     offerCooldown: 900
