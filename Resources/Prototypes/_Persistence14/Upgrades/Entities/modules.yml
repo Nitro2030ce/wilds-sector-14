@@ -46,7 +46,7 @@
 - type: entity
   id: GreenUpgradeModule
   parent: BaseUpgradeModule
-  name: upgrade module (TSEC-Pattern)
+  name: upgrade module (Corporate-Pattern)
   components:
   - type: Sprite
     layers:
