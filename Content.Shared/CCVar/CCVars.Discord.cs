@@ -65,6 +65,15 @@ public sealed partial class CCVars
     public static readonly CVarDef<string> DiscordRoundEndRoleWebhook =
         CVarDef.Create("discord.round_end_role", string.Empty, CVar.SERVERONLY);
 
+    // Wilds Sector 14 - Start
+
+    /// <summary>
+    ///    Role id for the Discord webhook to ping when the round starts.
+    /// </summary>
+    public static readonly CVarDef<string> DiscordRoundStartRoleWebhook =
+        CVarDef.Create("discord.round_start_role", string.Empty, CVar.SERVERONLY);
+
+    // Wilds Sector 14 - End
 
     /// <summary>
     ///     The token used to authenticate with Discord. For the Bot to function set: discord.token, discord.guild_id, and discord.prefix.

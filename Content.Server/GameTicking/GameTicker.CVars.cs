@@ -24,6 +24,13 @@ namespace Content.Server.GameTicking
         [ViewVariables]
         private string? DiscordRoundEndRole { get; set; }
 
+        //  Wilds Sector 14 - Start
+
+        [ViewVariables]
+        private string? DiscordRoundStartRole { get; set; }
+
+        //  Wilds Sector 14 - End
+
         private WebhookIdentifier? _webhookIdentifier;
 
         [ViewVariables]
@@ -72,6 +79,21 @@ namespace Content.Server.GameTicking
                     DiscordRoundEndRole = null;
                 }
             }, true);
+
+            // Wilds Sector 14 - Start
+
+            Subs.CVar(_cfg, CCVars.DiscordRoundStartRoleWebhook, value =>
+            {
+                DiscordRoundStartRole = value;
+
+                if (value == string.Empty)
+                {
+                    DiscordRoundStartRole = null;
+                }
+            }, true);
+
+            // Wilds Sector 14 - End
+
             Subs.CVar(_cfg, CCVars.RoundEndSoundCollection, value => RoundEndSoundCollection = value, true);
 #if EXCEPTION_TOLERANCE
             Subs.CVar(_cfg, CCVars.RoundStartFailShutdownCount, value => RoundStartFailShutdownCount = value, true);

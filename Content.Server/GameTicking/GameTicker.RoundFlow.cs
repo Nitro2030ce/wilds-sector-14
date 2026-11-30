@@ -795,6 +795,20 @@ namespace Content.Server.GameTicking
                 var payload = new WebhookPayload { Content = content };
 
                 await _discord.CreateMessage(_webhookIdentifier.Value, payload);
+
+                // Wilds Sector 14 - Start - Ping a role when the round starts
+
+                if (DiscordRoundStartRole == null)
+                    return;
+
+                content = Loc.GetString("discord-round-notifications-start-ping", ("roleId", DiscordRoundStartRole));
+                payload = new WebhookPayload { Content = content };
+                payload.AllowedMentions.AllowRoleMentions();
+
+                await _discord.CreateMessage(_webhookIdentifier.Value, payload);
+
+                // Wilds Sector 14 - End
+
             }
             catch (Exception e)
             {
