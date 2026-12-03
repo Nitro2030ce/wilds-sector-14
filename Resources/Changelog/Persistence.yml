@@ -344,4 +344,32 @@ Entries:
   id: 42
   time: '2026-12-02T19:53:48.0000000+00:00'
   url: https://github.com/michaelchessall/SS14-Persistence/pull/1063
+- author: Zetaplx
+  changes:
+  - message: Uninitialized grids should now power up correctly
+    type: Fix
+  id: 43
+  time: '2026-12-03T22:54:19.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1065
+- author: Wolfkey-SomeoneElseTookMyUsername
+  changes:
+  - message: Certain atmospheric conditions no longer prevent plants from exuding gasses.
+    type: Fix
+  id: 44
+  time: '2026-12-03T23:05:36.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1067
+- author: Zetaplx
+  changes:
+  - message: Personal Cryopods are BACK as a T3 industrial research
+    type: Add
+  id: 45
+  time: '2026-12-03T23:07:06.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1066
+- author: Cluckers1
+  changes:
+  - message: Added personal cryopod boards to the cargo market
+    type: Add
+  id: 46
+  time: '2026-12-03T23:08:08.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1064
 Order: 0
