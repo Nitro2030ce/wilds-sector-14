@@ -294,6 +294,24 @@
     Uranium: 600
   unlockUses: 6
 
+# Wilds Sector 14 - .35 Auto Extended Magazine
+
+- type: latheRecipe
+  parent: BaseEmptyAmmoRecipe
+  id: MagazinePistolHighCapacityEmpty
+  result: MagazinePistolHighCapacityEmpty
+  materials:
+    Steel: 25
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: MagazinePistolHighCapacity
+  result: MagazinePistolHighCapacity
+  materials:
+    Steel: 155
+
+# Wilds Sector 14 - End
+
 #Persistence 14 .25 caseless
 
 - type: latheRecipe
@@ -396,6 +414,24 @@
     Plastic: 240
     Uranium: 180
   unlockUses: 6
+
+# Wilds Sector 14 - .45 Magnum Magazines
+
+- type: latheRecipe
+  parent: BaseEmptyAmmoRecipe
+  id: MagazineMagnumEmpty
+  result: MagazineMagnumEmpty
+  materials:
+    Steel: 25
+
+- type: latheRecipe
+  parent: BaseAmmoRecipe
+  id: MagazineMagnum
+  result: MagazineMagnum
+  materials:
+    Steel: 105
+
+# Wilds Sector 14 - End
 
 # .10 Rifle
 - type: latheRecipe

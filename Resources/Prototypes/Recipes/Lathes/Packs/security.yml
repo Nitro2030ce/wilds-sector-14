@@ -71,7 +71,9 @@
   - MagazineLightRifle
   - MagazineLightRifleEmpty
   - MagazinePistol
+  - MagazinePistolHighCapacity # Wilds Sector 14
   - MagazinePistolCaselessRifleRecipe
+  - MagazinePistolHighCapacityEmpty # Wilds Sector 14
   - MagazinePistolEmpty
   - MagazinePistolSubMachineGun
   - MagazinePistolSubMachineGunEmpty
@@ -80,7 +82,9 @@
   - MagazineRifle
   - MagazineRifleEmpty
   - SpeedLoaderMagnum
+  - MagazineMagnum # Wilds Sector 14
   - SpeedLoaderMagnumEmpty
+  - MagazineMagnumEmpty # Wilds Sector 14
   - MagazineMarineRifle
   - MagazineMarineRifleEmpty
 
