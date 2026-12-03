@@ -112,6 +112,8 @@
   - ClothingHandsMercGlovesCombat
   - ClothingHandsTacticalMaidGloves
   - ClothingHandsGlovesCombat
+  - WantedListCartridge # Wilds Sector 14
+  - LogProbeCartridge # Wilds Sector 14
 
 - type: latheRecipePack
   id: SecurityBoards

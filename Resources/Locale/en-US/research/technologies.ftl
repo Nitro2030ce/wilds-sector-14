@@ -90,4 +90,3 @@ research-technology-bluespace-chemistry = Bluespace Chemistry
 research-technology-cremation = Crematorium
 research-technology-advanced-telecommunications = Advanced Telecommunications
 research-technology-paper-protection = Paperwork protection
-research-technology-personal-sleep-tech = Personal Sleep Technology

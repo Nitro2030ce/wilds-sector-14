@@ -1,19 +1,5 @@
 # Tier 1
 
-# Wilds Sector 14
-- type: technology
-  id: PersonalSleepTech
-  name: research-technology-personal-sleep-tech
-  icon:
-    sprite: Objects/Misc/module.rsi
-    state: engineering
-  discipline: CivilianServices
-  tier: 1
-  cost: 2500
-  recipeUnlocks:
-    PersonalCryoMachineCircuitboard: 6
-
-
 # _Persistence14 content
 - type: technology
   id: PlushieSoundActivation

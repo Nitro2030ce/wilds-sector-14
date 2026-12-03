@@ -119,6 +119,7 @@
   - FultonBeacon
   - ClothingShoesBootsMagAdv
   - ClothingBeltChiefEngineer
+  - NetProbeCartridge # Wilds Sector 14
 
 - type: latheRecipePack
   id: AtmosTools

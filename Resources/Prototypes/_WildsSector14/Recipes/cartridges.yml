@@ -1,0 +1,34 @@
+- type: latheRecipe
+  abstract: true
+  id: BasePDACartRecipe
+  categories:
+  - Tools
+  completetime: 2
+  materials:
+    Steel: 200
+    Glass: 150
+
+- type: latheRecipe
+  parent: BasePDACartRecipe
+  id: NetProbeCartridge
+  result: NetProbeCartridge
+
+- type: latheRecipe
+  parent: BasePDACartRecipe
+  id: LogProbeCartridge
+  result: LogProbeCartridge
+
+- type: latheRecipe
+  parent: BasePDACartRecipe
+  id: WantedListCartridge
+  result: WantedListCartridge
+
+- type: latheRecipe
+  parent: BasePDACartRecipe
+  id: MedTekCartridge
+  result: MedTekCartridge
+
+- type: latheRecipe
+  parent: BasePDACartRecipe
+  id: AstroNavCartridge
+  result: AstroNavCartridge

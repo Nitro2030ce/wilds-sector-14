@@ -114,6 +114,7 @@
   - HandheldCrewMonitorEmpty
   - Hypospray
   - SyndiHypo
+  - MedTekCartridge # Wilds Sector 14
 
 - type: latheRecipePack
   id: MedicalBoards

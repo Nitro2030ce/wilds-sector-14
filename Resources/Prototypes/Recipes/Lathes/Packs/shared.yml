@@ -70,6 +70,7 @@
   - ClothingHandsGlovesColorYellow
   - ClothingEyesGlassesMeson
   - ClothingEyesGlassesCommand
+  - AstroNavCartridge # Wilds Sector 14
 
 - type: latheRecipePack
   id: SalvageSecurityBoards

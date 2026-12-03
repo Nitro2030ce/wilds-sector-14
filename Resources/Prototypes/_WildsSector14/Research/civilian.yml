@@ -1,0 +1,31 @@
+# Tier 1
+
+- type: technology
+  id: PersonalSleepTech
+  name: research-technology-personal-sleep-tech
+  icon:
+    sprite: Objects/Misc/module.rsi
+    state: engineering
+  discipline: CivilianServices
+  tier: 1
+  cost: 2500
+  recipeUnlocks:
+    PersonalCryoMachineCircuitboard: 6
+
+# Tier 2
+
+- type: technology
+  id: PDASoftware
+  name: research-technology-pda-software
+  icon:
+    sprite: Objects/Devices/cartridge.rsi
+    state: cart-y
+  discipline: CivilianServices
+  tier: 2
+  cost: 5000
+  recipeUnlocks:
+    NetProbeCartridge: 2
+    LogProbeCartridge: 2
+    WantedListCartridge: 2
+    MedTekCartridge: 2
+    AstroNavCartridge: 2
