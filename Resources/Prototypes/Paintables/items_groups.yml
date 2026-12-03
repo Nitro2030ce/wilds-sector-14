@@ -101,12 +101,12 @@
     brigmedic: ClothingHeadsetBrigmedic
     service: ClothingHeadsetService
     command: ClothingHeadsetCommand
-    centcom: ClothingHeadsetCentCom
+    #centcom: ClothingHeadsetCentCom # Wilds Sector 14
     freelance: ClothingHeadsetFreelance
     wizard: ClothingHeadsetWizard
     ninja: ClothingHeadsetNinja
     overearcargo: ClothingHeadsetAltCargo
-    overearcentcom: ClothingHeadsetAltCentCom
+    #overearcentcom: ClothingHeadsetAltCentCom # Wilds Sector 14
     overearcommand: ClothingHeadsetAltCommand
     overearengineering: ClothingHeadsetAltEngineering
     overearfreelancer: ClothingHeadsetAltFreelancer
