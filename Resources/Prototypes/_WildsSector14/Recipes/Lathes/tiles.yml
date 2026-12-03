@@ -1,0 +1,9 @@
+- type: latheRecipe
+  parent: BaseSteelTileRecipe
+  id: FloorTileItemBar
+  result: FloorTileItemBar
+
+- type: latheRecipe
+  parent: BasePlasticTileRecipe
+  id: FloorTileItemKitchen
+  result: FloorTileItemKitchen

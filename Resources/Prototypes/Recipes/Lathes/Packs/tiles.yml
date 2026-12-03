@@ -34,6 +34,7 @@
   - FloorTileItemSteelPavementVertical
   - FloorTileItemSteelCheckerDark
   - FloorTileItemSteelCheckerLight
+  - FloorTileItemBar # - Wilds Sector 14
 
 - type: latheRecipePack
   id: FloorWhiteTilesStatic
@@ -126,6 +127,7 @@
   - FloorTileItemLino
   - FloorTileItemBoxing
   - FloorTileItemGym
+  - FloorTileItemKitchen # - Wilds Sector 14
 #  - FloorTileItemPlastic
 #  - FloorTileItemDarkPlastic
 #  - FloorTileItemWhitePlastic
