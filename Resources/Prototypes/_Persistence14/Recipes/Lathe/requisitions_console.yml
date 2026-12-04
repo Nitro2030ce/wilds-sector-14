@@ -5,3 +5,17 @@
   parent: [ BaseCircuitboardRecipe, BaseServiceComputerRecipeCategory ]
   id: RequisitionsConsoleCircuitboard
   result: RequisitionsConsoleCircuitboard
+
+# Wallmount thrusters, researched as part of shuttlecraft.
+- type: latheRecipe
+  parent: [ BaseElectronicsRecipe, BaseCircuitryRecipeCategory ]
+  id: ThrusterWallmountCircuitboard
+  result: ThrusterWallmountCircuitboard
+  unlockUses: 8
+
+# Subfloor gyroscopes, researched as part of shuttlecraft.
+- type: latheRecipe
+  parent: [ BaseCircuitboardRecipe, BaseSupplyMachineRecipeCategory ]
+  id: GyroscopeFloorMachineCircuitboard
+  result: GyroscopeFloorMachineCircuitboard
+  unlockUses: 2

@@ -372,4 +372,32 @@ Entries:
   id: 46
   time: '2026-12-03T23:08:08.0000000+00:00'
   url: https://github.com/michaelchessall/SS14-Persistence/pull/1064
+- author: Wolfkey-SomeoneElseTookMyUsername
+  changes:
+  - message: Newly mutated rainbow cannabis should no longer have glitched sprites. This change might not apply to existing rainbow cannabis plants and seeds.
+    type: Fix
+  id: 47
+  time: '2026-12-04T04:59:55.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1069
+- author: Cluckers1
+  changes:
+  - message: Nerfed Zeds and Watchers slightly, added extra flesh to flesh monstors.
+    type: Tweak
+  id: 48
+  time: '2026-12-04T06:27:13.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1068
+- author: Wolfkey-SomeoneElseTookMyUsername
+  changes:
+  - message: Wallmount thrusters can be properly constructed, and have the correct amount of thrust.
+    type: Fix
+  id: 49
+  time: '2026-12-04T09:05:11.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1070
+- author: Beridot
+  changes:
+  - message: Fixed the mailing unit UI, they were blank before.
+    type: Fix
+  id: 50
+  time: '2026-12-04T20:25:21.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1073
 Order: 0
