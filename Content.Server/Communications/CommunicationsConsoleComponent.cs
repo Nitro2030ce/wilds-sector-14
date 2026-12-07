@@ -53,7 +53,7 @@ namespace Content.Server.Communications
         /// </summary>
         [ViewVariables]
         [DataField]
-        public bool CanShuttle = true;
+        public bool CanShuttle;
 
         /// <summary>
         /// Announce on all grids (for nukies)
