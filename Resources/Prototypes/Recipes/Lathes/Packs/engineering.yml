@@ -51,6 +51,19 @@
 # Persistence: make emergency eva suit craftable
   - EmergencyEVAsuit
 
+# Persistence: add flasks
+- type: latheRecipePack
+  id: FlasksStatic
+  recipes:
+  - DrinkVacuumFlask
+  - DrinkLithiumFlask
+  - DrinkFlaskBar
+  - DrinkFlask
+  - DrinkHosFlask
+  - DrinkDetFlask
+  - DrinkShinyFlask
+  - DrinkFlaskOld
+
 - type: latheRecipePack
   id: ElectronicsStatic
   recipes:
@@ -118,8 +131,10 @@
   - Fulton
   - FultonBeacon
   - ClothingShoesBootsMagAdv
+  - JetpackCaptain
   - ClothingBeltChiefEngineer
   - NetProbeCartridge # Wilds Sector 14
+  - BoxFolderQmClipboard
 
 - type: latheRecipePack
   id: AtmosTools
