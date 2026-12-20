@@ -13,4 +13,13 @@ Entries:
   id: 2
   time: '2026-12-17T12:21:50.0000000+00:00'
   url: https://github.com/Nitro2030ce/wilds-sector-14/pull/6
+- author: Joaco545
+  changes:
+  - message: Made the normal air grenade crate have 9 air grenades
+    type: Tweak
+  - message: Added a bulk air grenade crate with 30 air grenades
+    type: Add
+  id: 3
+  time: '2026-12-20T21:08:08.0000000+00:00'
+  url: https://github.com/Nitro2030ce/wilds-sector-14/pull/7
 Order: 0
