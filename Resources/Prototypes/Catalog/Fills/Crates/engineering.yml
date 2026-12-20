@@ -274,10 +274,26 @@
   parent: CrateEngineering
   id: CrateAirGrenade
   name: air grenade crate
-  description: A crate containing 3 air grenades.
+  description: A crate containing 9 air grenades.
   components:
   - type: EntityTableContainerFill
     containers:
       entity_storage:
         id: AirGrenade
-        amount: 3
+        amount: 9 # Wilds Sector - More Air Grenades
+
+# Wilds Sector 14 - More Air Grenades
+
+- type: entity
+  parent: CrateEngineering
+  id: CrateAirGrenadeBulk
+  name: bulk air grenade crate
+  description: A crate containing 30 air grenades.
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage:
+        id: AirGrenade
+        amount: 30
+
+# Wilds Sector 14 - End
