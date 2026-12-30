@@ -641,3 +641,71 @@ Entries:
   id: 78
   time: '2026-12-29T20:49:52.0000000+00:00'
   url: https://github.com/michaelchessall/SS14-Persistence/pull/1128
+- author: Cluckers1
+  changes:
+  - message: Added new grids and rumors.
+    type: Add
+  - message: Added and buffed Behonker eye for the shadow market.
+    type: Add
+  - message: Bear pelts can be cut for cloth.
+    type: Tweak
+  id: 79
+  time: '2026-12-29T21:29:59.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1123
+- author: Cluckers1
+  changes:
+  - message: Added 2 new plushies, Pale and Mimii
+    type: Add
+  - message: Meera can now give HUGS!
+    type: Tweak
+  id: 80
+  time: '2026-12-29T21:34:45.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1129
+- author: SeniorCaution
+  changes:
+  - message: Re-added code for full replacement accent punctuation
+    type: Fix
+  id: 81
+  time: '2026-12-29T22:02:10.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1121
+- author: SeniorCaution
+  changes:
+  - message: Explosions no longer leave permanent light.
+    type: Fix
+  id: 82
+  time: '2026-12-29T22:07:49.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1122
+- author: nathan736
+  changes:
+  - message: 'Extended tape recorders can now be researched by science T1 service, Credit : bee4082 , art: another_fish_in_the_sea'
+    type: Add
+  id: 83
+  time: '2026-12-29T22:10:31.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1076
+- author: nullnominal
+  changes:
+  - message: AAC Tablets
+    type: Add
+  id: 84
+  time: '2026-12-29T22:13:45.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1118
+- author: amareyeen
+  changes:
+  - message: Comfy Chairs, Sofas, Benches, Pews and regal chair/throne.
+    type: Add
+  id: 85
+  time: '2026-12-30T19:54:14.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1134
+- author: AraiMaia
+  changes:
+  - message: You can now knock on airlocks and firelocks with alt-click. Combat mode makes you pound on them instead.
+    type: Add
+  - message: Talking on the radio now makes a click that people near you can hear.
+    type: Add
+  - message: Writing on paper now makes noise while you're writing
+    type: Add
+  - message: Using a computer now makes typing sounds.
+    type: Add
+  id: 86
+  time: '2026-12-30T19:56:44.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1132

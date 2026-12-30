@@ -525,6 +525,7 @@
     - MedicalClothingStatic
     - EmptyMedkitsStatic
     - SurgeryStatic
+    - AACTablet # DeltaV
     dynamicPacks:
     - MedicalHardsuits
     - Chemistry
