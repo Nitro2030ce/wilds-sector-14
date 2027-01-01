@@ -725,12 +725,10 @@ Entries:
   id: 88
   time: '2026-12-31T16:33:39.0000000+00:00'
   url: https://github.com/michaelchessall/SS14-Persistence/pull/1117
-- author: Joaco545
+- author: S-K-Tiger
   changes:
-  - message: Ported quick construction menu from The Den
-    type: Add
-  - message: Added quick construction menu to persistence-specific materials
-    type: Add
-  id: 89
-  time: '2026-12-31T16:53:07.0000000+00:00'
-  url: https://github.com/michaelchessall/SS14-Persistence/pull/1119
+  - message: Crash when attempting to copy thresholds in a air alarm.
+    type: Fix
+  id: 90
+  time: '2027-01-01T04:16:19.0000000+00:00'
+  url: https://github.com/michaelchessall/SS14-Persistence/pull/1137
